@@ -21,3 +21,25 @@ Engine support is verified per actual title/build, not universally inferred. Cyb
 - [Unity](Unity) · [milestone 10](https://github.com/Herbertofury/Hover-App/milestone/10)
 - [Cyberpunk 2077](Cyberpunk-2077) · [milestone 11](https://github.com/Herbertofury/Hover-App/milestone/11)
 - [The Witcher 3](The-Witcher-3) · [milestone 12](https://github.com/Herbertofury/Hover-App/milestone/12)
+
+## Additional dedicated game plans
+- [Oblivion original](Oblivion-original) · [milestone 13](https://github.com/Herbertofury/Hover-App/milestone/13)
+- [Oblivion Remastered](Oblivion-Remastered) · [milestone 14](https://github.com/Herbertofury/Hover-App/milestone/14)
+- [Terraria and tModLoader](Terraria-and-tModLoader) · [milestone 15](https://github.com/Herbertofury/Hover-App/milestone/15)
+- [Stardew Valley](Stardew-Valley) · [milestone 16](https://github.com/Herbertofury/Hover-App/milestone/16)
+- [Baldurs Gate 3](Baldurs-Gate-3) · [milestone 17](https://github.com/Herbertofury/Hover-App/milestone/17)
+
+## Engine research queue
+Research queue only, not shipped support or a popularity ranking. Validate actual games, format versions, lawful access and specialist licenses before opening implementation claims.
+- Source 1 / Source 2: distinct VPK/material/model/map formats; [ValveResourceFormat](https://github.com/ValveResourceFormat/ValveResourceFormat) is a Source 2 specialist starting point, not universal Source 1 compatibility.
+- id / Doom / Quake: research WAD/PAK and game-specific map/model generations separately.
+- Godot: investigate versioned PCK/resources without executing scenes/scripts.
+- MonoGame / XNA / FNA: [content pipeline architecture](https://docs.monogame.net/articles/getting_to_know/whatis/content_pipeline/CP_Architecture.html); XNB readers/types may be game-specific.
+- GameMaker and Ren'Py: inspect package/asset metadata where documented; never run scripts or bypass protected content.
+- RE Engine, RAGE, Larian and FromSoftware: identify each title/version and maintained specialist before decoding assets.
+- O3DE; CryEngine and Frostbite: further official-format/tool/license research required. Engine names alone do not establish parser support.
+
+## Mod community discovery queue
+Fallout 3, Fallout New Vegas, Morrowind, RimWorld, Factorio, Project Zomboid, Garry's Mod, Cities: Skylines, Lethal Company, Valheim and Risk of Rain 2 are research candidates, not a measured most-popular list or completed adapters. Use [Thunderstore communities](https://thunderstore.io/communities/) where applicable plus each game's official/community documentation. Do not assume every listed game is on Thunderstore or uses the same engine/mod format.
+
+For each candidate: confirm user relevance and formats, inventory maintained specialist tools, pin licenses/revisions, define useful previews/dependency information, obtain permitted fixtures, compare fidelity/resources, then add a dedicated page/milestone using the template. Never auto-download mods or expose private inventories.

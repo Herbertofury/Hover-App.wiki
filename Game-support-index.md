@@ -2,7 +2,7 @@
 
 Each game has its own acceptance milestone and wiki page. These are planned scopes, not a supported-game release list.
 
-Implementation checkpoint, 2026-11-12: [foundation PR #36](https://github.com/Herbertofury/Hover-App/pull/36) recovers the existing app. The [support-status file](https://github.com/Herbertofury/Hover-App/blob/work/hover-foundation/docs/support-status.json) tracks every existing milestone without declaring engine-wide support. Sims DBPF code is unverified partial metadata only; no listed game has passed its game-specific fixture, rendering or packaged-release acceptance gates.
+Implementation checkpoint, 2026-11-12: [foundation PR #36](https://github.com/Herbertofury/Hover-App/pull/36) and [DBPF correction #37](https://github.com/Herbertofury/Hover-App/pull/37) are merged. The [support-status file](https://github.com/Herbertofury/Hover-App/blob/main/docs/support-status.json) tracks every existing milestone without declaring engine-wide support. DBPF 2.1 index metadata matches LlamaLogic 5.3.0 on a 20-entry upstream test package; this does not establish CC dependencies, images, swatches or 3D. No listed game has passed its full game/build fixture, rendering or packaged-release acceptance gates.
 
 - [Skyrim](Skyrim) · [milestone 2](https://github.com/Herbertofury/Hover-App/milestone/2)
 - [Fallout 4](Fallout-4) · [milestone 8](https://github.com/Herbertofury/Hover-App/milestone/8)

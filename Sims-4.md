@@ -1,4 +1,7 @@
 ## Scope
+
+Implementation checkpoint, 2026-11-12: [PR #37](https://github.com/Herbertofury/Hover-App/pull/37) corrects and bounds DBPF 2.1 index metadata. All 20 ordered keys/decompressed sizes in an upstream test package match LlamaLogic.Packages 5.3.0; input SHA-256 is unchanged. Synthetic tests cover optional fields, all constant-key layouts, corrupt/truncated offsets/flags, budgets, cancellation and 4,096 deterministic mutations. [Pinned source/comparator/fixture evidence](https://github.com/Herbertofury/Hover-App/blob/main/docs/dbpf-evidence.md). This is metadata-only evidence; Tray grouping, CC/dependency resolution, embedded images, swatches, actual 3D and game/build acceptance remain unfinished. The external .NET comparator is not an app dependency.
+
 Group Tray households/lots/Sims rather than unrelated files; searchable actual CC dependencies with missing/ambiguous provenance. Package DBPF indexing, swatches and actual rotatable item geometry, textures/materials and dependencies. Embedded thumbnails are not reconstructed Sims/lot scenes; never label a static thumbnail interactive 3D. Separate item rendering from full Sim/lot reconstruction.
 
 ## Milestone and shared work

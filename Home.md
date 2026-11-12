@@ -6,7 +6,11 @@ Hover is the app name. **Hover-App** is the GitHub repository name.
 Fast, lightweight desktop hover previews and useful inspection of mod files, with a Rust-native implementation and minimal idle resource use.
 
 ## Current status
-This public repository and wiki are newly initialized. Existing local source has not yet been imported or validated here. A local Rust workspace has been identified, but that is not evidence of a tested release. No ready-to-use release is claimed.
+The desktop source is now recovered in [foundation PR #36](https://github.com/Herbertofury/Hover-App/pull/36), with the original desktop project preserved separately. Local Windows source checks pass: formatting, strict lint, 30 parent tests plus a concurrent-file subprocess probe, and release compilation. Fixtures are generated synthetic files; this is not real-game fidelity or Explorer interaction proof. No ready-to-use release is claimed.
+
+The foundation adds bounded replacement scheduling, stale-content invalidation, explicit media playback, local/cloud/link read guards, source sharing, Unicode path fixes, ZIP allocation guards and full license notices. See [current evidence and remaining gates](https://github.com/Herbertofury/Hover-App/blob/work/hover-foundation/docs/current-status.md) and the [per-milestone support status](https://github.com/Herbertofury/Hover-App/blob/work/hover-foundation/docs/support-status.json).
+
+Supported Windows UI automation currently fails before app input with a kernel-assets/path error. Hover, accessibility/DPI, real-game fixtures, installer, updates, restart and rollback remain unverified or incomplete. All game milestones remain open. A source build and a short idle smoke sample do not certify a release.
 
 ## Delivery checklist
 - [ ] Review and import the existing source safely, excluding secrets, personal data, build artifacts, and unlicensed third-party content.

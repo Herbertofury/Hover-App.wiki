@@ -19,6 +19,8 @@ Shared native WIC/GIF process containment passed job-limit/fault tests and 55 re
 
 The later [reload recovery #43](https://github.com/Herbertofury/Hover-App/pull/43) and [native measurement probe #44](https://github.com/Herbertofury/Hover-App/pull/44) passed both Windows toolchains with 60 actual-app checks plus the performance smoke probe. These shared services still do not establish any additional game-specific format/fidelity support.
 
+[LPAC decoder permissions #45](https://github.com/Herbertofury/Hover-App/pull/45) is merged with actual Windows denial probes, CPU/resource tests, six generated codec comparisons and 61 assertions per GUI/console entry on both toolchains. [The scoped evidence](https://github.com/Herbertofury/Hover-App/blob/main/docs/decoder-permissions.md) adds no game-format, dependency or rendering claim; all per-game gates above remain open.
+
 [New game template](New-game-template) | [Format research](Format-research-and-specialist-comparison) | [Bethesda deep research](Bethesda-specialist-research-and-delivery-plan)
 
 ## Engine families and REDengine games

@@ -17,6 +17,8 @@ Core parser/runtime/UI/release work and cross-game specialist tasks remain in [m
 
 Shared native WIC/GIF process containment passed job-limit/fault tests and 55 real-app checks on both Windows toolchains in [PR #42](https://github.com/Herbertofury/Hover-App/pull/42). This does not add game-format support or establish permission sandboxing. [Containment evidence and remaining boundaries](https://github.com/Herbertofury/Hover-App/blob/main/docs/decoder-containment.md) apply only to those image decode paths.
 
+The later [reload recovery #43](https://github.com/Herbertofury/Hover-App/pull/43) and [native measurement probe #44](https://github.com/Herbertofury/Hover-App/pull/44) passed both Windows toolchains with 60 actual-app checks plus the performance smoke probe. These shared services still do not establish any additional game-specific format/fidelity support.
+
 [New game template](New-game-template) | [Format research](Format-research-and-specialist-comparison) | [Bethesda deep research](Bethesda-specialist-research-and-delivery-plan)
 
 ## Engine families and REDengine games

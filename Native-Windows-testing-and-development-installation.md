@@ -1,0 +1,15 @@
+# Native Windows testing and development installation
+
+Checkpoint: 2026-11-12. [PR #46](https://github.com/Herbertofury/Hover-App/pull/46) is published to protected main as exact tested commit `8276ffbe1a27c0bc655dac0e7fe3e7a44d33ac6b`.
+
+Hover now has actual per-user development MSI packages, executable icon/version resources, a Start Menu shortcut with the native AppUserModelID, and first-party lifecycle CLI commands. The app is installed locally at `%LOCALAPPDATA%\Programs\Hover-Development`; this is an unsigned development build, not a verified release.
+
+`hover-agent.exe --version-json`, `--resident-status`, `--show` and `--shutdown` inspect/control the normal resident in the same installation under the current user. `hover.exe --agent-stdio` and `hover-agent.exe --stdio` own independent real native sessions for preview, state, interaction and painter-export tests. They do not inject input into other applications.
+
+The clean-source local suite and exact stable-channel packages passed 93 installer checks, eight 61-check GUI/console preview suites and four 17-check resident/isolation suites with the pinned public DBPF metadata fixture. The suite verifies source/installed hashes, Shell shortcut launch, icon/AppUserModelID, normal restart, LPAC decoding, failed incoming executable rollback, successful upgrade, downgrade guards, explicit older-package rollback and uninstall while preserving user additions. The final stable development install passed another 61 preview and 17 lifecycle checks, launched through the Start Menu and remained running. The performance probe retains 51 synthetic installed-app samples with cache/state/paint limitations stated.
+
+Both Rust 1.95 and 1.99 hosted Windows toolchains passed the complete installer suite in [push run 43358288103](https://github.com/Herbertofury/Hover-App/actions/runs/43358288103) and [PR run 43358294342](https://github.com/Herbertofury/Hover-App/actions/runs/43358294342), alongside the existing native safety, window, codec and agent checks. A fresh-profile failure found a volatile registry fixture colliding with Hover's actual namespace; the test now uses its own disposable leaf. Installer sequencing and companion-file handling were corrected after private negative fixtures exposed real failures. No ACL or security policy was weakened.
+
+These are same-source versioned development upgrade fixtures. Actual physical Explorer targeting/safe activation, taskbar pinning, accessibility/mixed DPI, different-production-code update, authenticated network delivery, interruption/power-loss recovery, broader decoder boundaries and every game/artist fidelity milestone remain open. An embedded image or metadata check never implies reconstructed 3D. No release or game milestone is complete.
+
+[Reproduce the native MSI workflow and inspect evidence](https://github.com/Herbertofury/Hover-App/blob/main/docs/native-installation.md). [CLI protocol](https://github.com/Herbertofury/Hover-App/blob/main/docs/agent-control.md). [Current support states](https://github.com/Herbertofury/Hover-App/blob/main/docs/support-status.json).

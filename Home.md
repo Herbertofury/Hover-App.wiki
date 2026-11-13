@@ -34,3 +34,5 @@ Actual Explorer targeting, safe typing/rename/drag/IME behavior, accessibility/D
 Record measured results with hardware, build identity, dataset, and test procedure. Treat near-instant response and minimal resource use as goals to verify, not guarantees. Keep private file inventories, credentials, and proprietary fixtures out of this public wiki.
 
 [Source repository](https://github.com/Herbertofury/Hover-App)
+
+Native Windows checkpoint: [development MSI, installed-app tests and lifecycle CLI](Native-Windows-testing-and-development-installation) are verified separately from the remaining physical shell, authenticated update and game-fidelity release gates. See merged [PR #46](https://github.com/Herbertofury/Hover-App/pull/46); no verified release is claimed.

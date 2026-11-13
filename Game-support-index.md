@@ -15,6 +15,8 @@ Implementation checkpoint, 2026-11-12: [foundation PR #36](https://github.com/He
 ## Shared work and truthful completion
 Core parser/runtime/UI/release work and cross-game specialist tasks remain in [milestone 1](https://github.com/Herbertofury/Hover-App/milestone/1). GitHub issues have only one milestone; game acceptance issues link shared implementations rather than duplicating them. A game milestone closes only with game-specific fixture, visual, safety, performance and packaged-release evidence.
 
+Shared native WIC/GIF process containment passed job-limit/fault tests and 55 real-app checks on both Windows toolchains in [PR #42](https://github.com/Herbertofury/Hover-App/pull/42). This does not add game-format support or establish permission sandboxing. [Containment evidence and remaining boundaries](https://github.com/Herbertofury/Hover-App/blob/main/docs/decoder-containment.md) apply only to those image decode paths.
+
 [New game template](New-game-template) | [Format research](Format-research-and-specialist-comparison) | [Bethesda deep research](Bethesda-specialist-research-and-delivery-plan)
 
 ## Engine families and REDengine games

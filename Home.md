@@ -36,3 +36,5 @@ Record measured results with hardware, build identity, dataset, and test procedu
 [Source repository](https://github.com/Herbertofury/Hover-App)
 
 Native Windows checkpoint: [development MSI, installed-app tests and lifecycle CLI](Native-Windows-testing-and-development-installation) are verified separately from the remaining physical shell, authenticated update and game-fidelity release gates. See merged [PR #46](https://github.com/Herbertofury/Hover-App/pull/46); no verified release is claimed.
+
+[Native comparison and installed-app evidence](Native-file-comparison-and-agent-testing): two-to-four independent previews and bounded differences; actual older-to-newer local development update verified. Physical Explorer/game fidelity and release gates remain open.

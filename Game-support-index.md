@@ -53,3 +53,5 @@ Fallout 3, Fallout New Vegas, Morrowind, RimWorld, Factorio, Project Zomboid, Ga
 For each candidate: confirm user relevance and formats, inventory maintained specialist tools, pin licenses/revisions, define useful previews/dependency information, obtain permitted fixtures, compare fidelity/resources, then add a dedicated page/milestone using the template. Never auto-download mods or expose private inventories.
 
 [Native development installation and CLI tests](Native-Windows-testing-and-development-installation) now exercise exact MSI packages and real installed GUI/console previews through upgrade, incoming-payload failure, explicit local rollback and uninstall (PR #46, Rust 1.95/1.99 Windows CI). The DBPF fixture still establishes index metadata only. These shared delivery tests add no game-format fidelity or completed game milestone.
+
+[Native comparison and installed-app evidence](Native-file-comparison-and-agent-testing): two-to-four independent previews and bounded differences; actual older-to-newer local development update verified. Physical Explorer/game fidelity and release gates remain open.

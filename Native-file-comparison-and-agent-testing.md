@@ -1,0 +1,11 @@
+# Native comparison and installed-app control
+
+[PR #47](https://github.com/Herbertofury/Hover-App/pull/47) is published to protected main as exact tested commit `81026214982851d67c7d798f32be68d499ce8813`. Both Rust 1.95 and 1.99 passed complete Windows checks in [push run 43369278846](https://github.com/Herbertofury/Hover-App/actions/runs/43369278846) and [PR run 43369283686](https://github.com/Herbertofury/Hover-App/actions/runs/43369283686).
+
+Compare two to four local files in a retained native window. Pan/zoom can link at actual pixel scale and normalized centers; animation starts paused and has explicit linked controls. Each pane loads independently and exposes its path, preview stage and limitations in a native tooltip. Compare decoded-preview PBGRA channels, aligned displayed text and file bytes as separate observations. Metadata never implies 3D, CC/dependency resolution or atomic-source equality. Different dimensions/frame counts and budgets produce explicit fallbacks.
+
+Both private stdio entry points drive the actual app windows, controls, focus, key-message path, painter, errors, reload recovery, rename and rapid cancellation. Each passed 66 checks with the reviewed public DBPF metadata fixture. Independent generated GDI+/Git controls matched. Physical Explorer selection integration, physical input, accessibility and mixed-monitor DPI remain unverified.
+
+Clean source `f739146` was packaged as unsigned development 0.1.2. The actual older installed 0.1.1 artifact passed 114 upgrade/failure/rollback/final-install checks, ten 61-check preview suites, five 17-check resident suites and four 66-check comparison suites. The final 0.1.2 app remains installed and running from its stable Start Menu shortcut. Installed payload hashes and existing user-added bytes matched. This proves a different-source local artifact update, not authenticated network delivery or a verified release.
+
+[Behavior, bounds and evidence](https://github.com/Herbertofury/Hover-App/blob/main/docs/native-comparison.md) · [installed evidence](https://github.com/Herbertofury/Hover-App/blob/main/docs/evidence/native-comparison-installed-2026-11-12.json) · [agent protocol](https://github.com/Herbertofury/Hover-App/blob/main/docs/agent-control.md). All game/release milestones remain open.
